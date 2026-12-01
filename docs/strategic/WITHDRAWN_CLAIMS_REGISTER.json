@@ -25,7 +25,8 @@
     "docs/strategic/CONSOLIDATED_INVESTIGATION_REPORT_2026_10_05.md",
     "docs/audit/PHANTOM_STOCK_ROOT_CAUSE",
     ".claude/skills/phantom-stock-forensics/",
-    "scripts/add_withdrawn_banners.py"
+    "scripts/add_withdrawn_banners.py",
+    "TODO-SEARCH/"
   ],
   "file_globs": [
     "*.md",
