@@ -1,3 +1,8 @@
+<!-- withdrawn-claims-banner -->
+> ⛔ **This file contains claims since withdrawn or corrected (flagged 2026-12-05).** Do not reuse them; use the corrections:
+> - corrected (`rwd-trust-owned`): RWD is not owned by the Faucitt Family Trust: its share ledger of 27 Oct 2023 records Daniel 33, Jacqueline 34 and Peter 33 of 100 shares, and Villa Via is a CC whose members are Peter and Jacqueline. The Trust holds a R10,000 claim against RWD, not its shares.
+> Register and sources: `docs/strategic/WITHDRAWN_CLAIMS_REGISTER.json` (cogpy/ad-res-j7).
+
 # Answering Affidavit Structure
 ## Case 2025-137857: Revenue Stream Hijacking
 
